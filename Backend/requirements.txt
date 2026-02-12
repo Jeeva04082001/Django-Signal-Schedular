@@ -1,0 +1,8 @@
+# pip install django-apscheduler
+
+
+
+
+
+apscheduler
+sqlalchemy
